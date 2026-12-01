@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes to the Infinara Ventures website are documented here.
+
+## [Unreleased]
+
+## [2026-12-01]
+
+### Added
+- Dedicated portfolio pages for Wavlon Lasers, Bendryx, Ovrendi, and Machinists Vault.
+- Entrepreneur recruitment page with the staged Entrepreneur-in-Residence model.
+- Investor overview with venture-specific and studio-level paths, Ovrendi funding gates, and appropriate financing disclaimers.
+- Founder profile for Kartar Chalotra based on the approved public-profile positioning.
+- Future venture ideas section, clearly separated from operating companies.
+- Shared responsive design system for the new portfolio and venture pages.
+
+### Changed
+- Portfolio cards now open internal company profiles under `/portfolio/company`.
+- Primary navigation now exposes Founders, Entrepreneurs, and Investors.
+- Sitemap expanded for all new public pages.
