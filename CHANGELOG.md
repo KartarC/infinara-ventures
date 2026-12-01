@@ -7,6 +7,10 @@ All notable changes to the Infinara Ventures website are documented here.
 ## [2026-12-01]
 
 ### Added
+- “About Us” navigation dropdown with “Our Founders.”
+- Company logos and explanatory hero treatments across all portfolio company pages.
+- Kartar Chalotra’s public LinkedIn profile and Person structured data.
+- Stage 1 and Stage 2 focus maps for industry, medical, and energy expansion.
 - Dedicated portfolio pages for Wavlon Lasers, Bendryx, Ovrendi, and Machinists Vault.
 - Entrepreneur recruitment page with the staged Entrepreneur-in-Residence model.
 - Investor overview with venture-specific and studio-level paths, Ovrendi funding gates, and appropriate financing disclaimers.
@@ -15,6 +19,7 @@ All notable changes to the Infinara Ventures website are documented here.
 - Shared responsive design system for the new portfolio and venture pages.
 
 ### Changed
+- Repositioned Infinara from manufacturing-only language to Stage 1 industry and Industry 4.0, followed by medical and energy companies.
 - Portfolio cards now open internal company profiles under `/portfolio/company`.
 - Primary navigation now exposes Founders, Entrepreneurs, and Investors.
 - Sitemap expanded for all new public pages.

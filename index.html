@@ -184,6 +184,13 @@ nav.scrolled{background:rgba(2,5,14,.7);backdrop-filter:blur(18px);border-bottom
 .navlinks a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--cyan);transition:width .3s}
 .navlinks a:hover{color:var(--cyan)}
 .navlinks a:hover::after{width:100%}
+.nav-dropdown{position:relative}
+.nav-dropdown>button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--muted);padding:.2rem 0;background:none;border:0;cursor:pointer}
+.nav-dropdown>button:hover{color:var(--cyan)}
+.about-menu{position:absolute;top:calc(100% + .9rem);left:50%;transform:translate(-50%,-8px);min-width:180px;padding:.55rem;border:1px solid var(--line);border-radius:15px;background:rgba(2,5,14,.96);box-shadow:0 20px 60px rgba(0,0,0,.35);opacity:0;visibility:hidden;transition:.25s}
+.nav-dropdown:hover .about-menu,.nav-dropdown:focus-within .about-menu{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.about-menu a{display:block;padding:.65rem .75rem;border-radius:9px;white-space:nowrap}
+.about-menu a:hover{background:rgba(56,225,255,.08)}
 .nav-cta{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;padding:.6rem 1.3rem;border:1px solid rgba(56,225,255,.45);border-radius:99px;color:var(--cyan);transition:.3s}
 .nav-cta:hover{background:rgba(56,225,255,.12);box-shadow:0 0 24px rgba(56,225,255,.25)}
 .burger{display:none;z-index:60;position:relative;width:40px;height:40px;flex-direction:column;align-items:center;justify-content:center;gap:6px}
@@ -427,7 +434,7 @@ body.menu-open .earth-hud,.earth-hud.hud-hidden{opacity:0;pointer-events:none}
     <a href="#kardashev">The Scale</a>
     <a href="/portfolio">Portfolio</a>
     <a href="/entrepreneurs">Entrepreneurs</a>
-    <a href="/founders">Founders</a>
+    <div class="nav-dropdown"><button aria-haspopup="true">About Us</button><div class="about-menu"><a href="/founders">Our Founders</a></div></div>
     <a href="/investors">Investors</a>
   </div>
   <a class="nav-cta" href="#contact">Partner With Us</a>
@@ -438,8 +445,9 @@ body.menu-open .earth-hud,.earth-hud.hud-hidden{opacity:0;pointer-events:none}
   <div class="mm-label">Navigate</div>
   <a href="#kardashev">The Scale</a>
   <a href="/portfolio">Portfolio</a>
+  <div class="mm-label" style="margin:1rem 0 .2rem">About Us</div>
+  <a href="/founders">Our Founders</a>
   <a href="/entrepreneurs">Entrepreneurs</a>
-  <a href="/founders">Founders</a>
   <a href="/investors">Investors</a>
   <a href="/cornerstones">Cornerstones</a>
   <a href="#contact">Partner With Us</a>
