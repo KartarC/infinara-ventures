@@ -22,6 +22,7 @@ All notable changes to the Infinara Ventures website are documented here.
 - Redesigned operating portfolio cards as visual headers using real software, equipment, and product imagery.
 - Replaced the Ovrendi placeholder mark with official GetOvrendi.com branding on a high-contrast logo backplate.
 - Replaced the founder initials placeholder with Kartar Chalotra’s public profile portrait and LinkedIn link.
+- Updated Kartar Chalotra’s founder card and social metadata to use the supplied LinkedIn profile image.
 - Repositioned Infinara from manufacturing-only language to Stage 1 industry and Industry 4.0, followed by medical and energy companies.
 - Portfolio cards now open internal company profiles under `/portfolio/company`.
 - Primary navigation now exposes Founders, Entrepreneurs, and Investors.
