@@ -55,6 +55,23 @@ p{color:var(--muted)}
 .card h3{font-size:clamp(1.65rem,3vw,2.25rem);margin-bottom:.8rem}
 .card p{max-width:520px}
 .card-link{display:inline-flex;margin-top:1.6rem;color:var(--cyan);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase}
+.company-card{min-height:0;padding:0;display:flex;flex-direction:column}
+.company-card .card-media,.company-card .card-body{position:relative;z-index:1}
+.card-media{min-height:230px;display:flex;align-items:flex-end;padding:1.35rem;background-image:linear-gradient(180deg,rgba(2,5,14,.02),rgba(2,5,14,.72)),var(--card-image);background-size:cover;background-position:center;overflow:hidden}
+.card-media:after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(2,5,14,.08),transparent 48%,rgba(56,225,255,.08));pointer-events:none}
+.bendryx-media{background-position:center 58%}
+.software-media{background-position:center top}
+.vault-media{background-position:center}
+.company-logo-plate{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;min-height:64px;max-width:min(82%,320px);padding:.72rem 1rem;border:1px solid rgba(255,255,255,.18);border-radius:14px;background:rgba(3,8,18,.9);box-shadow:0 14px 40px rgba(0,0,0,.4);backdrop-filter:blur(12px)}
+.company-logo-plate.light{background:rgba(255,255,255,.94);border-color:rgba(255,255,255,.7)}
+.company-logo-plate img{width:auto;max-width:230px;max-height:48px;object-fit:contain}
+.ovrendi-lockup{gap:.65rem;background:rgba(25,27,31,.94)}
+.ovrendi-lockup img{width:38px;height:38px}
+.ovrendi-lockup span{font-family:"Space Grotesk";font-size:1.45rem;font-weight:700;letter-spacing:-.03em;color:#fff}
+.card-body{display:flex;flex:1;flex-direction:column;padding:clamp(1.5rem,3vw,2.25rem)}
+.company-card .card-link{margin-top:auto;padding-top:1.6rem}
+.founder-photo{aspect-ratio:1;min-height:0;padding:0;overflow:hidden;background:#07101f}
+.founder-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
 .idea-card{min-height:240px}
 .idea-card .num{font-family:"Space Grotesk";font-size:.7rem;letter-spacing:.2em;color:var(--cyan);margin-bottom:3rem}
 .band{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;padding:clamp(2rem,5vw,4rem);border:1px solid rgba(56,225,255,.28);border-radius:var(--radius);background:linear-gradient(135deg,rgba(56,225,255,.08),rgba(110,140,255,.06))}
