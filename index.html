@@ -179,7 +179,7 @@ nav.scrolled{background:rgba(2,5,14,.7);backdrop-filter:blur(18px);border-bottom
 .logo .mark{width:30px;height:30px;object-fit:contain;flex:none;
   filter:drop-shadow(0 0 6px rgba(56,225,255,.45)) drop-shadow(0 0 1px rgba(234,241,255,.6))}
 .logo span.v{color:var(--muted);font-weight:400}
-.navlinks{display:flex;gap:2.2rem;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.navlinks{display:flex;gap:clamp(.9rem,1.6vw,2rem);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .navlinks a{transition:color .25s;position:relative;padding:.2rem 0}
 .navlinks a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--cyan);transition:width .3s}
 .navlinks a:hover{color:var(--cyan)}
@@ -199,11 +199,11 @@ body.menu-open .burger span:nth-child(1){transform:translateY(4px) rotate(45deg)
 body.menu-open .burger span:nth-child(2){transform:translateY(-3.5px) rotate(-45deg)}
 .mobile-menu{
   position:fixed;inset:0;z-index:55;background:rgba(2,5,14,.92);backdrop-filter:blur(24px);
-  display:flex;flex-direction:column;justify-content:center;gap:.4rem;padding:0 2rem;
+  display:flex;flex-direction:column;justify-content:safe center;gap:.18rem;padding:4.5rem 2rem 1rem;overflow-y:auto;
   opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s;
 }
 body.menu-open .mobile-menu{opacity:1;visibility:visible}
-.mobile-menu a{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.8rem,8vw,2.6rem);font-weight:600;padding:.5rem 0;color:var(--ink);
+.mobile-menu a{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.4rem,6vw,2.25rem);font-weight:600;padding:.28rem 0;color:var(--ink);
   transform:translateY(20px);opacity:0;transition:transform .5s,opacity .5s,color .3s}
 body.menu-open .mobile-menu a{transform:none;opacity:1}
 .mobile-menu a:nth-child(2){transition-delay:.05s}.mobile-menu a:nth-child(3){transition-delay:.1s}
@@ -436,6 +436,7 @@ body.menu-open .earth-hud,.earth-hud.hud-hidden{opacity:0;pointer-events:none}
     <a href="/entrepreneurs">Entrepreneurs</a>
     <div class="nav-dropdown"><button aria-haspopup="true">About Us</button><div class="about-menu"><a href="/founders">Our Founders</a></div></div>
     <a href="/investors">Investors</a>
+    <a href="/blog">Blog</a>
   </div>
   <a class="nav-cta" href="#contact">Partner With Us</a>
   <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
@@ -449,6 +450,7 @@ body.menu-open .earth-hud,.earth-hud.hud-hidden{opacity:0;pointer-events:none}
   <a href="/founders">Our Founders</a>
   <a href="/entrepreneurs">Entrepreneurs</a>
   <a href="/investors">Investors</a>
+    <a href="/blog">Blog</a>
   <a href="/cornerstones">Cornerstones</a>
   <a href="#contact">Partner With Us</a>
 </div>
@@ -656,6 +658,7 @@ body.menu-open .earth-hud,.earth-hud.hud-hidden{opacity:0;pointer-events:none}
     <a href="/founders">Founders</a>
     <a href="/entrepreneurs">Entrepreneurs</a>
     <a href="/investors">Investors</a>
+    <a href="/blog">Blog</a>
     <a href="/cornerstones">Cornerstones</a>
     <a href="#contact">Contact</a>
   </div>
