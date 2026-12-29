@@ -7,6 +7,7 @@ All notable changes to the Infinara Ventures website are documented here.
 ## [2026-12-29]
 
 ### Added
+- Added AnnoSource to the operating portfolio, with an official brand graphic and logo, AI data licensing profile at `/portfolio/annosource`, and links to its official website.
 - Added Kartar Chalotra’s Co-Founder & COO role at AnnoSource, with a link to annosource.com and updated Person metadata.
 - Added a public Blog at `/blog` with upcoming topic areas covering industry, AI, medicine, energy, entrepreneurship and the Type I civilization vision.
 - Added Blog navigation to the home, venture and cornerstone pages, and included it in the sitemap.
